@@ -1,0 +1,10 @@
+# title: Support tickets by topic
+# subtitle: Share of last month's queue
+# source: Example data, not a real help desk
+# unit: %
+Topic,Share
+Billing,34
+Login,27
+Shipping,18
+Product,13
+Other,8

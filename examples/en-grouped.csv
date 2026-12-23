@@ -1,0 +1,9 @@
+# title: Quarterly revenue by region
+# subtitle: Three regions, four quarters
+# source: Example data, not a real company
+# unit: USD millions
+Quarter,North,South,West
+Q1,42,38,29
+Q2,51,44,33
+Q3,47,49,36
+Q4,58,53,41

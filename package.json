@@ -1,0 +1,50 @@
+{
+  "name": "chart-skill",
+  "version": "1.0.0",
+  "description": "Turn a CSV file or a small Markdown table into a designed chart image, in Chinese or English.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alicmer/chart-skill.git"
+  },
+  "homepage": "https://github.com/Alicmer/chart-skill",
+  "bugs": {
+    "url": "https://github.com/Alicmer/chart-skill/issues"
+  },
+  "bin": {
+    "chart-skill": "./bin/chart-skill.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "fonts",
+    "examples",
+    "references",
+    "docs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "render": "node ./bin/chart-skill.js render",
+    "demo": "node ./scripts/demo.mjs",
+    "gallery": "node ./scripts/gallery.mjs",
+    "check": "node ./scripts/check.mjs",
+    "test": "node --test test/*.test.js && node ./scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "chart",
+    "csv",
+    "svg",
+    "png",
+    "agent-skill",
+    "data-visualization"
+  ],
+  "dependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}

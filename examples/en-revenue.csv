@@ -1,0 +1,10 @@
+# title: H1 2026 revenue by channel
+# subtitle: Example figures for a vertical bar chart
+# source: Example data, not a real company
+# unit: USD millions
+Channel,Revenue
+Retail,18.6
+Online,24.2
+Partners,12.8
+Enterprise,9.7
+Export,6.4

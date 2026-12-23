@@ -1,0 +1,9 @@
+# title: Device mix by market
+# subtitle: Each row sums to 100
+# source: Example data, not a real analytics export
+# unit: %
+Market,Phone,Desktop,Tablet
+US,62,29,9
+UK,58,33,9
+JP,71,22,7
+BR,76,18,6
